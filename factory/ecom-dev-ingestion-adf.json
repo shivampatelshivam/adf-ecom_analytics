@@ -1,0 +1,15 @@
+{
+	"name": "ecom-dev-ingestion-adf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "uksouth",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "86f36a40-2de1-4c5a-87f7-7f1181a629ce",
+		"tenantId": "f19600e1-2407-402a-8e4f-7937b3db589b"
+	}
+}
